@@ -135,54 +135,82 @@ After you manage to advance in rank, namely rank 2+, you will have the opportuni
 ### For players without premium account
 
 #### Rank 1
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,1
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,1
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,1
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,1
 
 #### Rank 2
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,2
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,2
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,2
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,2
 
 #### Rank 3
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,3
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,3
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,3
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,3
 
 #### Rank 4
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,4
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,4
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,4
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,4
 
 #### Rank 5
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,5
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,5
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,5
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,5
 
 #### Rank 6 or Leader
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,6
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,6
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,6
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,6
 
 ### For players with premium account
 
 #### Rank 1
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,6
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,6
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,6
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,6
 
 #### Rank 2
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,7
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,7
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,7
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,7
 
 #### Rank 3
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,8
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,8
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,8
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,8
 
 #### Rank 4
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,9
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,9
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,9
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 1,9
 
 #### Rank 5
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 2
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 2
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 2
 
 #### Rank 6 or Leader
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 2,1
-2. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 2,1
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,1
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 2,1
+
+### For players with VIP account
+
+If you have a VIP account, these values apply even if you also have a premium account.
+
+#### Rank 1
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,1
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 2,1
+
+#### Rank 2
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,2
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 2,2
+
+#### Rank 3
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,3
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 2,3
+
+#### Rank 4
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,4
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 2,4
+
+#### Rank 5
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,5
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 2,5
+
+#### Rank 6 or Leader
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,6
+2. For a suspect caught escaping: earnings = [7,3 * (247 + random(15) + 100)] * 2,6
 
 Notes:
 * ***random(15)*** represents a random number from 1 to 15.
@@ -243,7 +271,7 @@ Both commands have one parameter, the name or ID of the player you want to handc
 ### /punish
 The /punish command is used to immobilize a player in prison.<br>
 The command has a single parameter, the player's name or ID, with the server automatically setting the suspect's punishment.<br>
-When you punish a prisoner you will receive **$600** for each /punish you issue.
+When you punish a prisoner you will receive **$1,800** for each /punish you issue.
 
 *Example: /punish Adi007*
 

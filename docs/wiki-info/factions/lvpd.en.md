@@ -153,66 +153,82 @@ If you have civic sense and like to respect the law, this is your place.
 ### For players without premium account
 
 #### Rank 1
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,1
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,1
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,1
+2. For a fine: earnings = 2 * fine_price * 1,1
 
 #### Rank 2
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,2
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,2
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,2
+2. For a fine: earnings = 2 * fine_price * 1,2
 
 #### Rank 3
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,3
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,3
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,3
+2. For a fine: earnings = 2 * fine_price * 1,3
 
 #### Rank 4
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,4
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,4
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,4
+2. For a fine: earnings = 2 * fine_price * 1,4
 
 #### Rank 5
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,5
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,5
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,5
+2. For a fine: earnings = 2 * fine_price * 1,5
 
 #### Rank 6 or Leader
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,6
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,6
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,6
+2. For a fine: earnings = 2 * fine_price * 1,6
 
 ### For players with premium account
 
 #### Rank 1
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,6
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,6
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,6
+2. For a fine: earnings = 2 * fine_price * 1,6
 
 #### Rank 2
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,7
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,7
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,7
+2. For a fine: earnings = 2 * fine_price * 1,7
 
 #### Rank 3
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,8
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,8
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,8
+2. For a fine: earnings = 2 * fine_price * 1,8
 
 #### Rank 4
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,9
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 1,9
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,9
+2. For a fine: earnings = 2 * fine_price * 1,9
 
 #### Rank 5
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 2
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 2
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2
+2. For a fine: earnings = 2 * fine_price * 2
 
 #### Rank 6 or Leader
-1. For an arrested suspect: earnings = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 2,1
-2. For a fine: earnings = 2 * fine_price
-3. For a suspect caught escaping: earnings = [2,43 * (247 + random(15) + 100)] * 2,1
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,1
+2. For a fine: earnings = 2 * fine_price * 2,1
+
+### For players with VIP account
+
+If you have a VIP account, these values apply even if you also have a premium account.
+
+#### Rank 1
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,1
+2. For a fine: earnings = 2 * fine_price * 2,1
+
+#### Rank 2
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,2
+2. For a fine: earnings = 2 * fine_price * 2,2
+
+#### Rank 3
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,3
+2. For a fine: earnings = 2 * fine_price * 2,3
+
+#### Rank 4
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,4
+2. For a fine: earnings = 2 * fine_price * 2,4
+
+#### Rank 5
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,5
+2. For a fine: earnings = 2 * fine_price * 2,5
+
+#### Rank 6 or Leader
+1. For an arrested suspect: earnings = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,6
+2. For a fine: earnings = 2 * fine_price * 2,6
 
 Notes:
 * ***random(15)*** represents a random number from 1 to 15.
@@ -342,6 +358,24 @@ Server police officers use this command to issue fines to players.<br>
 It uses a single parameter, the ID or name of the player to whom you want to issue the fine.
 
 *Example: /ticket 130*
+
+Ticket prices:
+
+- Illegal Parking - **$2,160**
+- Illegal Driving - **$1,800**
+- Messing with Traffic - **$1,800**
+- Use of Hydraulics - **$720**
+- Use of NOS - **$1,440**
+- Unlicensed Materials - **$360**
+- Headlights Off - **$2,160**
+- Breaking Speed Limit (Under 50km/h) - **$2,520**
+- Breaking Speed Limit (Over 50km/h) - **$3,600**
+- Selling or Creating Weapons - **$1,080**
+- Walking on the road - **$1,080**
+- Drunk driving - **$1,800**
+- Disturbing Radar - **$3,000**
+
+Players of level 4 - 7 pay half the price, and players of level 1 - 3 cannot be given tickets.
 
 ### /radars
 The /radars command is available to rank 4+ members from LSPD, LVPD and SFPD factions which will display an informative table about all placed radars (police officer name, faction, placement area and imposed speed limit).

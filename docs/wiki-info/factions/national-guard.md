@@ -135,54 +135,82 @@ Dupa ce veti reusi sa avansati in rang, si anume rang 2+, veti avea posibilitate
 ### Pentru jucatorii fara cont premium
 
 #### Rank 1
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,1
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,1
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,1
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,1
 
 #### Rank 2
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,2
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,2
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,2
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,2
 
 #### Rank 3
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,3
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,3
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,3
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,3
 
 #### Rank 4
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,4
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,4
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,4
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,4
 
 #### Rank 5
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,5
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,5
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,5
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,5
 
 #### Rank 6 sau Lider
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,6
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,6
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,6
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,6
 
 ### Pentru jucatorii cu cont premium
 
 #### Rank 1
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,6
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,6
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,6
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,6
 
 #### Rank 2
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,7
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,7
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,7
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,7
 
 #### Rank 3
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,8
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,8
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,8
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,8
 
 #### Rank 4
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,9
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,9
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,9
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 1,9
 
 #### Rank 5
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 2
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 2
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 2
 
 #### Rank 6 sau Lider
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 2,1
-2. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 2,1
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,1
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 2,1
+
+### Pentru jucatorii cu cont VIP
+
+Daca aveti cont VIP, se aplica aceste valori chiar daca aveti si cont premium.
+
+#### Rank 1
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,1
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 2,1
+
+#### Rank 2
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,2
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 2,2
+
+#### Rank 3
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,3
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 2,3
+
+#### Rank 4
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,4
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 2,4
+
+#### Rank 5
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,5
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 2,5
+
+#### Rank 6 sau Lider
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,6
+2. Pentru un suspect prins evadand: castig = [7,3 * (247 + random(15) + 100)] * 2,6
 
 Note:
 * ***random(15)*** reprezinta un numar aleatoriu de la 1 la 15.
@@ -244,7 +272,7 @@ Ambele comenzi prezinta un parametru, numele sau ID-ul jucatorului pe are doriti
 ### /punish
 Comanda /punish este folosita pentru a imobiliza un jucator aflat in inchisoare.<br>
 Comanda dispune de un singur parametru, numele sau ID-ul jucatorului, serverul setand automat pedeapsa suspectului.<br>
-In momentul in care pedepsiti un detinut o sa primiti **$600** pentru fiecare /punish pe care il acordati.
+In momentul in care pedepsiti un detinut o sa primiti **$1.800** pentru fiecare /punish pe care il acordati.
 
 *Exemplu: /punish Adi007*
 
