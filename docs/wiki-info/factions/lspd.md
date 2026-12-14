@@ -153,66 +153,82 @@ Daca ai simt civic si iti place sa respecti legea, aici este locul tau.
 ### Pentru jucatorii fara cont premium
 
 #### Rank 1
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,1
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,1
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,1
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,1
 
 #### Rank 2
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,2
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,2
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,2
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,2
 
 #### Rank 3
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,3
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,3
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,3
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,3
 
 #### Rank 4
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,4
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,4
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,4
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,4
 
 #### Rank 5
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,5
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,5
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,5
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,5
 
 #### Rank 6 sau Lider
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,6
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,6
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,6
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,6
 
 ### Pentru jucatorii cu cont premium
 
 #### Rank 1
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,6
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,6
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,6
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,6
 
 #### Rank 2
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,7
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,7
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,7
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,7
 
 #### Rank 3
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,8
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,8
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,8
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,8
 
 #### Rank 4
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 1,9
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 1,9
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 1,9
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 1,9
 
 #### Rank 5
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 2
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 2
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 2
 
 #### Rank 6 sau Lider
-1. Pentru un suspect arestat: castig = [2,43 * (247 + random(15) + 10 * WantedLevel)] * 2,1
-2. Pentru o amenda: castig = 2 * pretul_amenzii
-3. Pentru un suspect prins evadand: castig = [2,43 * (247 + random(15) + 100)] * 2,1
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,1
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 2,1
+
+### Pentru jucatorii cu cont VIP
+
+Daca aveti cont VIP, se aplica aceste valori chiar daca aveti si cont premium.
+
+#### Rank 1
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,1
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 2,1
+
+#### Rank 2
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,2
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 2,2
+
+#### Rank 3
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,3
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 2,3
+
+#### Rank 4
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,4
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 2,4
+
+#### Rank 5
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,5
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 2,5
+
+#### Rank 6 sau Lider
+1. Pentru un suspect arestat: castig = [7,3 * (247 + random(15) + 10 * WantedLevel)] * 2,6
+2. Pentru o amenda: castig = 2 * pretul_amenzii * 2,6
 
 Note:
 * ***random(15)*** reprezinta un numar aleatoriu de la 1 la 15.
@@ -342,6 +358,24 @@ Politistii serverului folosesc aceasta comanda pentru a acorda amenzi jucatorilo
 Aceasta foloseste un singur parametru, ID-ul sau numele jucatorului caruia doriti sa-i acordati amenda.
 
 *Exemplu: /ticket 130*
+
+Preturile amenzilor:
+
+- Parcat Neregulamentar - **$2.160**
+- Condus Neregulamentar - **$1.800**
+- Deranjarea Traficului - **$1.800**
+- Folosire Hidraulice - **$720**
+- Folosire NOS - **$1.440**
+- Materiale fara Licenta - **$360**
+- Faruri Oprite - **$2.160**
+- Incalcare Limita Viteza (Sub 50km/h) - **$2.520**
+- Incalcare Limita Viteza (Peste 50km/h) - **$3.600**
+- Vanzare sau Creare Arme - **$1.080**
+- Mers pe partea carosabila - **$1.080**
+- Condus sub influenta - **$1.800**
+- Perturbare Radar - **$3.000**
+
+Jucatorii de level 4 - 7 platesc jumatate din pret, iar jucatorilor de level 1 - 3 nu li se pot acorda amenzi.
 
 ### /radars
 Comanda /radars este disponibila membrilor de rank 4+ din factiunile LSPD, LVPD si SFPD care va afisa un tabel informativ cu privire la toate radarele amplasate (numele politistului, factiunea, zona amplasarii si limita de viteza impusa).
