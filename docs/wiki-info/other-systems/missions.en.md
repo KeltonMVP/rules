@@ -81,6 +81,8 @@ You will be able to find on the game map an icon specific to each character that
     * Reward: **$15,000 and 5 MPs**
 * No party can be thrown without music, so OG needs your help to get some speakers. You will participate in a dance-off on Los Santos beach where you will have to demonstrate your dancing skills, and then steal the music van. To finish the mission you will have to get a high enough percentage to please the organizers and steal their van. To dance, follow the screen and press the arrow keys simultaneously with the arrows that will appear on your screen.
     * Reward: **$5,000 and 3 MPs**
+* OG Loc needs your help organizing a beach party in Los Santos. You will have to transport 11 pieces of equipment from Ocean Docks to the event location, set them up and repair any items damaged during transport. Afterwards, you must connect the 6 speakers and the DJ mixer's 8 inputs by completing interactive minigames. Finally, refuel the generator using two gas cans to get the party started. Be careful during transportation, as damaging the truck or dying will result in mission failure.
+    * Prize: **$15,000 and 5 MP**
 
 
 ## Nea' Mirel
@@ -98,7 +100,7 @@ You will be able to find on the game map an icon specific to each character that
 
 ## Dimitri Petrenko
 <div style="display: flex; align-items: center;">
-  <img src="/images/wiki/general/DimitriMapIcon.png" style="width: 100px; height: 100px; border-radius: 50%; margin-right: 15px;">
+  <img src="/images/wiki/general/dimitriMapIcon.png" style="width: 100px; height: 100px; border-radius: 50%; margin-right: 15px;">
   <div>
     <strong>The crazy Russian scientist Dimitri Petrenko can be found on the map by the icon with the letter "D".</strong>
   </div>

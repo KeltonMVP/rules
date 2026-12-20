@@ -83,11 +83,13 @@ Veti putea gasi pe harta jocului cate o iconita specifica fiecarui caracter care
     * Premiu: **$15,000 si 5 MP-uri**
 * Nicio petrecere nu poate fi data fara muzica, asadar OG are nevoie de ajutorul tau pentru a obtine niste difuzoare. Vei participa intr-un dance-off pe plaja Los Santos unde va trebui sa iti demonstrezi abilitatile in dans, iar mai apoi sa furi duba cu muzica. Pentru a termina misiunea va trebui sa obtii un procentaj suficient de ridicat pentru a-i multumi pe organizatori si sa le furi duba. Pentru a dansa urmareste ecranul si apasa pe tastele cu sageti concomitent cu sagetile care iti vor aparea pe ecran.
     * Premiu: **$5,000 si 3 MP-uri**
+* OG Loc are nevoie de ajutorul tau pentru a organiza o petrecere pe plaja din Los Santos. Va trebui sa transporti 11 echipamente de la Ocean Docks pana la locatie, sa le amplasezi si sa repari eventualele obiecte deteriorate pe drum. Mai apoi, va trebui sa conectezi cele 6 boxe si cele 8 intrari ale mixerului DJ prin intermediul unor minigame-uri, iar la final sa alimentezi generatorul cu doua canistre de benzina pentru a porni petrecerea. Ai grija la transport, deoarece deteriorarea camionului sau moartea ta vor duce la esuarea misiunii.
+    * Premiu: **$15,000 si 5 MP-uri**
 
 
 ## Nea' Mirel
 <div style="display: flex; align-items: center;">
-  <img src="/images/wiki/general/NeaMirelMapicon.png" style="width: 100px; height: 100px; border-radius: 50%; margin-right: 15px;">
+  <img src="/images/wiki/general/NeaMirelMapIcon.png" style="width: 100px; height: 100px; border-radius: 50%; margin-right: 15px;">
   <div>
     <strong>Nea' Mirel, un adevarat pasionat de Tampa, poate fi gasit pe harta dupa iconita cu litera „T".<br>Acest personaj este disponibil doar cu anumite ocazii speciale.</strong>
   </div>
@@ -100,7 +102,7 @@ Veti putea gasi pe harta jocului cate o iconita specifica fiecarui caracter care
 
 ## Dimitri Petrenko
 <div style="display: flex; align-items: center;">
-  <img src="/images/wiki/general/DimitriMapIcon.png" style="width: 100px; height: 100px; border-radius: 50%; margin-right: 15px;">
+  <img src="/images/wiki/general/dimitriMapIcon.png" style="width: 100px; height: 100px; border-radius: 50%; margin-right: 15px;">
   <div>
     <strong>Nebunul savant rusnac Dimitri Petrenko poate fi gasit pe harta dupa iconita cu litera „D".</strong>
   </div>
