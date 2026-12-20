@@ -19,7 +19,7 @@ Job Goalul reprezinta un seif la care poate contribui orice jucator care muncest
     * **Job Goal:** reprezinta procentajul sau suma pe care jucatorii impreuna trebuie s-o atinga pentru a fi premiati.
     * **Your Goal:** reprezinta procentajul sau suma pe care fiecare jucator individual trebuie s-o atinga pentru a fi premiat.
     * **Bonus 100 Gold:** reprezinta procentajul sau numarul de Job Goal-uri la care un jucator trebuie sa contribuie pentru a primi bonusul in gold.
-        * Acest bonus se reseteaza in fiecare zi de Luni. Asadar trebuie ca in minim 5 din 7 zile cate sunt intr-o saptamana sa se realizeze si sa contribuiti in totalitate la Job Goal pentru a beneficia de acest bonus.
+        * Acest bonus se reseteaza in fiecare zi de Luni. Asadar trebuie ca in minim 5 din 7 zile cate sunt intr-o saptamana sa se realizeze si sa contribuiti in totalitate la Job Goal pentru a beneficia de acest bonus de **100 Gold** pe langa care mai primiti si **1 rotire la Roata Norocului**.
 * Pragul pentru seif pentru toti jucatorii cat si pragul individual pentru fiecare jucator in parte poate fi ajustat de catre Adminii Level 5 in functie de activitatea de pe fiecare server.
 * Job Goalul se reseteaza zilnic la miezul noptii.
 * In momentul in care Job Goalul este de 100% nu se mai pot aduce contributii individuale la acesta si veti putea face asta abia in ziua urmatoare.
