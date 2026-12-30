@@ -358,19 +358,19 @@ It uses a single parameter, the ID or name of the player to whom you want to iss
 
 Ticket prices:
 
-- Illegal Parking - **$2,160**
-- Illegal Driving - **$1,800**
-- Messing with Traffic - **$1,800**
-- Use of Hydraulics - **$720**
-- Use of NOS - **$1,440**
-- Unlicensed Materials - **$360**
-- Headlights Off - **$2,160**
-- Breaking Speed Limit (Under 50km/h) - **$2,520**
-- Breaking Speed Limit (Over 50km/h) - **$3,600**
-- Selling or Creating Weapons - **$1,080**
-- Walking on the road - **$1,080**
-- Drunk driving - **$1,800**
-- Disturbing Radar - **$3,000**
+- Illegal Parking - **$1,440**
+- Illegal Driving - **$1,200**
+- Messing with Traffic - **$1,200**
+- Use of Hydraulics - **$480**
+- Use of NOS - **$960**
+- Unlicensed Materials - **$240**
+- Headlights Off - **$1,440**
+- Breaking Speed Limit (Under 50km/h) - **$1,680**
+- Breaking Speed Limit (Over 50km/h) - **$2,400**
+- Selling or Creating Weapons - **$720**
+- Walking on the road - **$720**
+- Drunk driving - **$1,200**
+- Disturbing Radar - **$2,000**
 
 Players of level 4 - 7 pay half the price, and players of level 1 - 3 cannot be given tickets.
 

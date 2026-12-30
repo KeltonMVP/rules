@@ -49,11 +49,15 @@ The bonuses you can receive are the following:
 * Reach **level 100** and you will receive **PERMANENT** Premium Account.
 * Obtain 3 paydays, and for the 3rd PayDay you will receive: Double Respect Points.
 * Obtain 4 paydays, and for the 4th PayDay you will receive: Double Robbery Points, Double Escape Points, Double Clear FP, Double Lawyer Accept Points (only for police officers).
-* Obtain 6 paydays, and for the 6th PayDay you will receive: 10 Mission Points, 1 Lawyer Accept, 100 Drugs (only for gangsters).
-* Obtain 10 paydays, and for the 10th PayDay you will receive: Triple Respect Points, Triple Clear FP, Triple Robbery Points, Triple Escape Points, 10 Gold and 1 free use of /bail.
+* Obtain 6 paydays, and for the 6th PayDay you will receive: 10 Mission Points, 1 Lawyer Accept, 50,000 materials (only for gangsters). Needs **2 real hours** played that day.
+* Obtain 10 paydays, and for the 10th PayDay you will receive: Triple Respect Points, Triple Clear FP, Triple Robbery Points, Triple Escape Points, 10 Gold and 1 free use of /bail. Needs **2 real hours** played that day, and another 2 real hours each time you get it again that day (4 for the second one, 6 for the third).
 
 
 **Note:** After obtaining a certain bonus, it restarts from the beginning, which means you have to obtain that number of paydays again to receive the same bonus again. However, to receive the next bonus you only need to obtain the remaining paydays.
+
+**Real hours:** the hours played without AFK or /sleep, the same as the Real Hours on the website's Monthly Played page. They count per day, from 00:00 to 23:59, and the payday bonus counters also reset every day at 00:00. If a bonus needs more real hours than you have, it waits and you get it at the first payday after you reach them. Your real minutes are shown on /tasks (page 3).
+
+If the server reaches **800 players online** between **18:00 and 22:00**, the players online at that moment with **2 real hours** played that day receive a money and Respect Points bonus, once per day. Players who reach 2 real hours later that day (until 23:59) receive it then.
 
 
 There are also other types of bonuses that are given depending on the account level, as follows:

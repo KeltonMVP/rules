@@ -361,19 +361,19 @@ Aceasta foloseste un singur parametru, ID-ul sau numele jucatorului caruia dorit
 
 Preturile amenzilor:
 
-- Parcat Neregulamentar - **$2.160**
-- Condus Neregulamentar - **$1.800**
-- Deranjarea Traficului - **$1.800**
-- Folosire Hidraulice - **$720**
-- Folosire NOS - **$1.440**
-- Materiale fara Licenta - **$360**
-- Faruri Oprite - **$2.160**
-- Incalcare Limita Viteza (Sub 50km/h) - **$2.520**
-- Incalcare Limita Viteza (Peste 50km/h) - **$3.600**
-- Vanzare sau Creare Arme - **$1.080**
-- Mers pe partea carosabila - **$1.080**
-- Condus sub influenta - **$1.800**
-- Perturbare Radar - **$3.000**
+- Parcat Neregulamentar - **$1.440**
+- Condus Neregulamentar - **$1.200**
+- Deranjarea Traficului - **$1.200**
+- Folosire Hidraulice - **$480**
+- Folosire NOS - **$960**
+- Materiale fara Licenta - **$240**
+- Faruri Oprite - **$1.440**
+- Incalcare Limita Viteza (Sub 50km/h) - **$1.680**
+- Incalcare Limita Viteza (Peste 50km/h) - **$2.400**
+- Vanzare sau Creare Arme - **$720**
+- Mers pe partea carosabila - **$720**
+- Condus sub influenta - **$1.200**
+- Perturbare Radar - **$2.000**
 
 Jucatorii de level 4 - 7 platesc jumatate din pret, iar jucatorilor de level 1 - 3 nu li se pot acorda amenzi.
 

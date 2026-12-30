@@ -40,6 +40,7 @@ In momentul achizitionarii unui astfel de pachet, veti primi kick din partea ser
 ## Caracteristici
 
 - Dupa expirarea perioadei de beneficiere a clanului, proprietarul are la dispozitie 30 de zile sa reinnoiasca clanul.
+- HQ-ul clanului se pierde la 7 zile dupa expirarea clanului. Clanul primeste inapoi HQ Claim-ul si il poate folosi cu **/claimhq** dupa reinnoire.
 - Daca se ating 30 de zile de inactivitate (fara reinnoire), clanul este automat desfiintat din joc, iar sectiunea clanului de pe forum este mutata de la clanuri oficiale la clanuri neoficiale.
 - Proprietarul poate sa desfiinteze oricand clanul, sau sa-l cedeze altui jucator.
 

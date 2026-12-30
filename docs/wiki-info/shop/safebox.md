@@ -52,7 +52,7 @@ Sistemul de Safebox permite jucatorilor stocarea de arme, materiale si droguri o
 * **Skill 4 Distribuitor de Arme** - 1 glont ~  ocupa 11 de unitati.
 * **Skill 5 Distribuitor de Arme** - 1 glont ~  ocupa 8 de unitati.
 
-<span style="color:rgb(170,17,17); font-weight: bold;">Shotgun / Combat:</span>
+<span style="color:rgb(170,17,17); font-weight: bold;">Shotgun / Sawn-off / Combat:</span>
 
 * **Skill 1 Distribuitor de Arme** - 1 glont ~  ocupa 40 de unitati.
 * **Skill 2 Distribuitor de Arme** - 1 glont ~  ocupa 35 de unitati.
@@ -68,7 +68,7 @@ Sistemul de Safebox permite jucatorilor stocarea de arme, materiale si droguri o
 * **Skill 4 Distribuitor de Arme** - 1 glont ~  ocupa 21 de unitati.
 * **Skill 5 Distribuitor de Arme** - 1 glont ~  ocupa 20 de unitati.
 
-<span style="color:rgb(170,17,17); font-weight: bold;">MP5 / TEC-9:​​</span>
+<span style="color:rgb(170,17,17); font-weight: bold;">MP5 / Uzi / TEC-9:​​</span>
 
 * **Skill 1 Distribuitor de Arme** - 1 glont ~  ocupa 15 de unitati.
 * **Skill 2 Distribuitor de Arme** - 1 glont ~  ocupa 14 de unitati.

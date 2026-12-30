@@ -264,7 +264,7 @@ _Exemplu: /clandeposit materials 1000000_
 
 ### /cwithdrawpower
 
-Comanda este disponibila doar pentru liderii de clan, acestia pot seta rangul minim care poate folosi comanda /clanwithdraw pentru bani, materiale sau droguri.
+Comanda este disponibila doar pentru liderii de clan, acestia pot seta rangul minim care poate folosi comanda /clanwithdraw pentru bani, materiale sau droguri, dar si comanda /corder.
 
 ### /claimhq
 

@@ -49,6 +49,7 @@ Folosind comanda **/claninfo** veti putea vedea cate HQ Claim aveti disponibile.
 ## Utilizare
 
 - Ownerul clanului poate revendica un HQ de clan disponibil pe harta folosind comanda /claimhq la intrarea in HQ.
+- Comanda /claimhq functioneaza doar daca clanul indeplineste conditiile de activitate: **3 jucatori activi** (**2** pentru clanurile mai vechi de 2 ani) si **500 XP de clan**, in luna curenta sau in cea trecuta. Se iau in calcul doar membrii aflati in clan de cel putin 7 zile. Detalii gasiti in capitolul **Inactivitatea Clanului** din pagina Clans.
 - Dupa utilizarea comenzii de mai sus HQ-ul va intra in posesia clanului.
 
 ## Cum cumperi?

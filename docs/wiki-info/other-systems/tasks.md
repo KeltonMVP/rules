@@ -12,11 +12,11 @@ icon: material/clipboard-check
 * ​Sistemul de Task-uri Zilnice este o lista simpla, liniara, un Sistem Grila 3x3 extrem de interactiv (tip Bingo).
 * Jucatorii trebuie sa formeze linii (orizontale, verticale sau diagonale) pentru a-si maximiza platile zilnice.
 * Pentru a accesa noua interfata dinamica, jucatorii trebuie sa foloseasca comanda (**/tasks**).
-* Pentru a asigura diversitatea si a preveni ca sistemul sa se simta repetitiv, un set masiv de **82 de task-uri** unice exista in total, acoperind toate aspectele serverului (condus, munca la joburi, explorare, cumparaturi, interactiune etc.).
+* Pentru a asigura diversitatea si a preveni ca sistemul sa se simta repetitiv, un set masiv de **87 de task-uri** unice exista in total, acoperind toate aspectele serverului (condus, munca la joburi, explorare, cumparaturi, interactiune etc.).
 * Aceste task-uri sunt impartite in 3 niveluri de dificultate, care sunt distribuite strategic in grila 3x3 de catre algoritmul serverului:
 
 <details style="border: 2px solid rgb(46, 204, 113); border-radius: 12px; padding: 15px; background: rgba(0, 0, 0, 0.1); color: white; transition: 0.3s ease;">
-  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(46, 204, 113);">43 Task-urilor Usoare</summary>
+  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(46, 204, 113);">44 Task-urilor Usoare</summary>
   <div style="padding: 20px 0 0 20px; font-size: 16px;">
     1. Salută un jucător (folosește /wave în fața lui)<br>
     2. Mănâncă 3 hotdogi<br>
@@ -61,12 +61,13 @@ icon: material/clipboard-check
     41. Aruncă 5 fumigene (cumpără-le dintr-un 24/7)<br>
     42. Cumpără o lopată de la afacerea Farmer (/buy)<br>
     43. Vizitează un HQ de facțiune<br>
+    44. Finalizează o cursă completă ca Șofer de Autobuz (/work)<br>
 </div>
 </details>
 
 
 <details style="border: 2px solid rgb(243, 156, 18); border-radius: 12px; padding: 15px; background: rgba(0, 0, 0, 0.1); color: white; transition: 0.3s ease;">
-  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(243, 156, 18);">22 Task-urilor Medii</summary>
+  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(243, 156, 18);">24 Task-urilor Medii</summary>
   <div style="padding: 20px 0 0 20px; font-size: 16px;">
     1. Condu 30 de kilometri cu o mașină<br>
     2. Zboară 40 de kilometri cu un avion sau elicopter<br>
@@ -90,12 +91,14 @@ icon: material/clipboard-check
     20. Eliberează un prizonier ca avocat<br>
     21. Cumpără un mandat de la primărie/poliție<br>
     22. Mergi pe o bicicletă cel puțin 10 kilometri<br>
+    23. Oferă restul corect de 5 ori la Casa de Bilete ca Șofer de Autobuz<br>
+    24. Încarcă 5 bagaje în autocar ca Șofer de Autobuz<br>
 </div>
 </details>
 
 
 <details style="border: 2px solid rgb(231, 76, 60); border-radius: 12px; padding: 15px; background: rgba(0, 0, 0, 0.1); color: white; transition: 0.3s ease;">
-  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(231, 76, 60);">17 Task-urilor Grele</summary>
+  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(231, 76, 60);">19 Task-urilor Grele</summary>
   <div style="padding: 20px 0 0 20px; font-size: 16px;">
     1. Completează 3 livrări ca Trucker în locații diferite<br>
     2. Finalizează cu succes un jaf (rob)<br>
@@ -114,6 +117,8 @@ icon: material/clipboard-check
     15. Mergi pe o roată (wheelie) pe o motocicletă cel puțin 10 kilometri<br>
     16. Muncește la 3 joburi diferite<br>
     17. Jefuiește (pickpocket) 3 jucători diferiți<br>
+    18. Ajungi la timp la 15 stații ca Șofer de Autobuz<br>
+    19. Finalizează 2 curse în Las Venturas ca Șofer de Autobuz<br>
 </div>
 </details>
 
@@ -147,3 +152,7 @@ icon: material/clipboard-check
 * **Pagina 3 (Recompense Zilnice Pasive):** 
     * Afiseaza o lista clara a recompenselor clasice bazate pe orele jucate (bonusurile de 3, 4, 6 si 10 ore jucate).
     * Jucatorii isi pot verifica acum cu usurinta orele jucate din ziua respectiva si pot vedea exact ce avantaje vor debloca la urmatorul prag.
+    * Orele pentru aceste bonusuri se reseteaza zilnic la 00:00.
+    * Bonusurile de 6 si 10 ore cer si **2 ore reale** jucate in ziua respectiva (timpul jucat fara AFK sau /sleep, numarat de la 00:00). Bonusul de 10 ore cere inca 2 ore reale de fiecare data cand este primit din nou in aceeasi zi (4 ore reale pentru al doilea, 6 pentru al treilea). Pagina afiseaza minutele reale langa aceste bonusuri.
+    * Daca jucatorul nu are inca destule ore reale, bonusul il asteapta si este primit la primul payday dupa ce le atinge.
+    * Pagina afiseaza si bonusul primit cand serverul atinge **800 de jucatori** intre **18:00 si 22:00**, acordat jucatorilor cu 2 ore reale jucate in ziua respectiva.

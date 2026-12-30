@@ -49,11 +49,15 @@ Bonusurile pe care le puteti primi sunt urmatoarele:
 * Atinge **nivel 100** si vei primi Cont Premium **PERMANENT**.
 * Obtine 3 payday-uri, iar pentru cel de-al 3-lea PayDay vei primi​: Dublu Puncte de Respect.
 * Obtine 4 payday-uri, iar pentru cel de-al 4-lea PayDay vei primi: Dublu Puncte de Jaf, Dublu Puncte de Evadare, Dublu Clear FP, Dublu Puncte de Accept Lawyer (doar pentru politisti).
-* Obtine 6 payday-uri, iar pentru cel de-al 6-lea PayDay vei primi:​ 10 Puncte de Misiune, 1 Accept Lawyer, 100 Droguri (doar pentru gangsteri).
-* Obtine 10 payday-uri, iar pentru cel de-al 10-lea PayDay vei primi: Triplu Puncte de Respect, Triplu Clear FP, Triplu Puncte de Jaf, Triplu Puncte de Evadare, 10 Gold si 1 utilizare gratuita de /bail.
+* Obtine 6 payday-uri, iar pentru cel de-al 6-lea PayDay vei primi:​ 10 Puncte de Misiune, 1 Accept Lawyer, 50.000 de materiale (doar pentru gangsteri). Necesita **2 ore reale** jucate in ziua respectiva.
+* Obtine 10 payday-uri, iar pentru cel de-al 10-lea PayDay vei primi: Triplu Puncte de Respect, Triplu Clear FP, Triplu Puncte de Jaf, Triplu Puncte de Evadare, 10 Gold si 1 utilizare gratuita de /bail. Necesita **2 ore reale** jucate in ziua respectiva si inca 2 ore reale de fiecare data cand este primit din nou in aceeasi zi (4 pentru al doilea, 6 pentru al treilea).
 
 
 **Nota:** Dupa obtinerea unui anumit bonus, acesta se reia de la inceput, ceea ce inseamna ca trebuie sa obtineti din nou respectivul numar de payday-uri pentru a primi din nou acelasi bonus. Pentru a primi insa urmatorul bonus trebuie doar sa obtineti payday-urile ramase.
+
+**Ore reale:** orele jucate fara AFK sau /sleep, la fel ca Real Hours de pe pagina Monthly Played de pe site. Se numara pe zi, de la 00:00 la 23:59, iar contoarele bonusurilor de payday se reseteaza si ele zilnic la 00:00. Daca un bonus cere mai multe ore reale decat aveti, acesta va asteapta si il primiti la primul payday dupa ce le atingeti. Minutele reale se vad pe /tasks (pagina 3).
+
+Daca serverul atinge **800 de jucatori online** intre **18:00 si 22:00**, jucatorii conectati in acel moment care au **2 ore reale** jucate in ziua respectiva primesc un bonus de bani si Puncte de Respect, o data pe zi. Cei care ajung la 2 ore reale mai tarziu in aceeasi zi (pana la 23:59) il primesc atunci.
 
 
 Exista de asemenea alte tipuri de bonusuri care se ofera in functie de nivelul contului, astfel:

@@ -13,11 +13,11 @@ icon: material/clipboard-check
 * The Daily Task System is a simple, linear list, a highly interactive 3x3 Grid System (Bingo-like).
 * Players must form lines (horizontal, vertical or diagonal) to maximize their daily payouts.
 * To access the new dynamic interface, players must use the (**/tasks**) command.
-* To ensure diversity and prevent the system from feeling repetitive, a massive set of **82 unique tasks** exist in total, covering all aspects of the server (driving, working on jobs, exploring, shopping, interacting, etc.).
+* To ensure diversity and prevent the system from feeling repetitive, a massive set of **87 unique tasks** exist in total, covering all aspects of the server (driving, working on jobs, exploring, shopping, interacting, etc.).
 * These tasks are divided into 3 difficulty levels, which are strategically distributed across the 3x3 grid by the server algorithm:
 
 <details style="border: 2px solid rgb(46, 204, 113); border-radius: 12px; padding: 15px; background: rgba(0, 0, 0, 0.1); color: white; transition: 0.3s ease;">
-  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(46, 204, 113);">43 Easy Tasks</summary>
+  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(46, 204, 113);">44 Easy Tasks</summary>
   <div style="padding: 20px 0 0 20px; font-size: 16px;">
     1. Greet a player (use /wave in front of them)<br>
     2. Eat 3 hotdogs<br>
@@ -62,12 +62,13 @@ icon: material/clipboard-check
     41. Throw 5 smoke bombs (buy them from a 24/7)<br>
     42. Buy a shovel from the Farmer business (/buy)<br>
     43. Visit a faction HQ<br>
+    44. Complete a full line as a Bus Driver (/work)<br>
 </div>
 </details>
 
 
 <details style="border: 2px solid rgb(243, 156, 18); border-radius: 12px; padding: 15px; background: rgba(0, 0, 0, 0.1); color: white; transition: 0.3s ease;">
-  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(243, 156, 18);">22 Medium Tasks</summary>
+  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(243, 156, 18);">24 Medium Tasks</summary>
   <div style="padding: 20px 0 0 20px; font-size: 16px;">
     1. Drive 30 kilometers in a car<br>
     2. Fly 40 kilometers in a plane or helicopter<br>
@@ -91,12 +92,14 @@ icon: material/clipboard-check
     20. Release a prisoner as a Lawyer<br>
     21. Buy a warrant from the city hall/police<br>
     22. Ride a bicycle at least 10 kilometers<br>
+    23. Give the correct change 5 times at the Ticket Register as a Bus Driver<br>
+    24. Load 5 pieces of luggage into the coach as a Bus Driver<br>
 </div>
 </details>
 
 
 <details style="border: 2px solid rgb(231, 76, 60); border-radius: 12px; padding: 15px; background: rgba(0, 0, 0, 0.1); color: white; transition: 0.3s ease;">
-  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(231, 76, 60);">17 Hard Tasks</summary>
+  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(231, 76, 60);">19 Hard Tasks</summary>
   <div style="padding: 20px 0 0 20px; font-size: 16px;">
     1. Complete 3 deliveries as a Trucker in different locations<br>
     2. Successfully complete a robbery (rob)<br>
@@ -115,6 +118,8 @@ icon: material/clipboard-check
     15. Go on a wheelie (wheelie) on a motorcycle for at least 10 kilometers<br>
     16. Work at 3 different jobs<br>
     17. Pickpocket 3 different players<br>
+    18. Reach 15 stops on time as a Bus Driver<br>
+    19. Complete 2 lines in Las Venturas as a Bus Driver<br>
 </div>
 </details>
 
@@ -148,3 +153,7 @@ icon: material/clipboard-check
 * **Page 3 (Daily Passive Rewards):**
 * Displays a clear list of classic rewards based on hours played (3, 4, 6, and 10 hour play bonuses).
 * Players can now easily check their hours played that day and see exactly what perks they will unlock at the next milestone.
+* The hours for these bonuses reset every day at 00:00.
+* The 6 and 10 hour bonuses also need **2 real hours** played that day (time played without AFK or /sleep, counted from 00:00). The 10 hour bonus needs another 2 real hours each time you get it again that day (4 real hours for the second one, 6 for the third). The page shows your real minutes next to these bonuses.
+* If you don't have enough real hours yet, the bonus waits and you get it at the first payday after you reach them.
+* The page also shows the bonus for the server reaching **800 players** between **18:00 and 22:00**, given to players with 2 real hours played that day.

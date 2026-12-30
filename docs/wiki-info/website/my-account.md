@@ -163,6 +163,12 @@ Exista doua tipuri de realizari, pentru un total de **280** de achievementuri:
 * Cele care pot fi obtinute o singura data si altele care masoara de cate ori a avut loc o anumita actiune.
 * Spre exemplu, o realizare care se acorda o singura data este sa atingeti nivel 20, iar o realizare care se contorizeaza este sa organizati un eveniment.
 
+## Monthly Played
+
+Pagina Monthly Played afiseaza, pentru fiecare luna, orele jucate pe server (reale + sleep) si orele reale jucate (fara AFK sau /sleep), impreuna cu un grafic.
+
+Sub acesta, graficul **Daily Real Hours** afiseaza orele reale jucate in fiecare din ultimele 60 de zile. O zi se numara de la 00:00 la 23:59. Aceeasi pagina se gaseste si pe profilul fiecarui jucator.
+
 ## Faction
 
 Pagina factiunilor cuprinde diverse informatii si loguri cu privire la factiunile in care jucatorul activeaza sau a activat in trecut.
