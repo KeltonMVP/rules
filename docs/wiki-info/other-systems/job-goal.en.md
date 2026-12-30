@@ -18,8 +18,8 @@ Job Goal represents a safe to which any player who works at a job can contribute
 * This HUD is composed of 3 things:
     * **Job Goal:** represents the percentage or amount that players together must reach to be rewarded.
     * **Your Goal:** represents the percentage or amount that each individual player must reach to be rewarded.
-    * **Bonus 100 Gold:** represents the percentage or number of Job Goals to which a player must contribute to receive the gold bonus.
-        * This bonus is reset every Monday. Therefore, in at least 5 out of 7 days in a week, you must complete and fully contribute to the Job Goal to benefit from this bonus.
+    * **Bonus 100 Gold:** represents the percentage or number of Job Goals to which a player must contribute in order to receive the bonus in gold. 
+        * This bonus is reset every Monday. Therefore, in at least 5 out of 7 days in a week, you must complete and fully contribute to Job Goal in order to benefit from this bonus of **100 Gold** in addition to which you also receive **1 Wheel of Fortune**.
 * The threshold for the safe for all players as well as the individual threshold for each player can be adjusted by Level 5 Admins depending on the activity on each server.
 * The Job Goal is reset daily at midnight.
 * When the Job Goal is at 100%, individual contributions can no longer be made to it and you will be able to do that only the next day.

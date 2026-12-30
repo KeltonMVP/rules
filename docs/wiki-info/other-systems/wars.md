@@ -30,7 +30,7 @@ Warurile sunt confruntarile dintre ganguri, in urma carora se poate castiga resp
     * In timpul verii, warurile se poarta intr-un interval stabilit in urma unui sondaj pe website.
 * Atunci cand un gang are un razboi, membrii respectivelor ganguri vor vedea pe harta jocului teritoriul pentru care se tine razboiu, osciland intre culoarea gangului ofensiv si culoarea gangului defensiv (pentru vizualizarea teritoriilor se foloseste comanda /turfs).
 * In timpul razboiului pot fi folosite numai vehicule personale sau detinute de mafie.
-    * **Exceptie:** Forklift, Journey, Mr.Whoopee, Coach, Hotdog, Packer, Bus, DFT-30, Dune, Tanker, Petrol Trailer/Article Trailer, Trashmaster, Barracks, Roadtrain, Linerunner, Flatbed si Enforcer.
+    * **Exceptie:** Forklift, Journey, Mr.Whoopee, Coach, Hotdog, Packer, Bus, DFT-30, Dune, Tanker, Petrol Trailer/Article Trailer, Trashmaster, Barracks, Roadtrain, Linerunner, Flatbed, Enforcer, Boxville si Securicar.
 * Fiecare gang are obligatia de a asculta indicatiile liderului si subliderilor factiunii.
 
 ### Distribuirea armelor

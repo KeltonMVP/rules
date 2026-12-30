@@ -157,16 +157,16 @@ icon: material/magnify
 ## Castig in functie de skill
 * Fiecare investigatie Detective are acum un salariu de baza determinat de skill-ul Detective al liderului.
 * Urmatoarele sume reprezinta salariile de baza pentru un contract complet inainte de aplicarea bonusurilor suplimentare de job​:
-    * **Skill 1** - Witness Statements: **$500**.
-    * **Skill 2** - Witness Statements: **$550**.
-    * **Skill 3** - Witness Statements: **$680**.
-    * **Skill 4** - Bullet Trajectory Reconstruction: **$970**.
-    * **Skill 5** - Bullet Trajectory Reconstruction: **$1,250**.
-    * **Skill 6** - Bullet Trajectory Reconstruction: **$1,550**.
-    * **Skill 7** - Coded Dead Drop: **$2,100**.
-    * **Skill 8** - Coded Dead Drop: **$2,700**.
-    * **Skill 9** - Coded Dead Drop: **$3,300**.
-    * **Skill 10** - Selected Investigation: **$3,900**.
+    * **Skill 1** - Witness Statements: **$350**.
+    * **Skill 2** - Witness Statements: **$385**.
+    * **Skill 3** - Witness Statements: **$476**.
+    * **Skill 4** - Bullet Trajectory Reconstruction: **$679**.
+    * **Skill 5** - Bullet Trajectory Reconstruction: **$875**.
+    * **Skill 6** - Bullet Trajectory Reconstruction: **$1,085**.
+    * **Skill 7** - Coded Dead Drop: **$1,470**.
+    * **Skill 8** - Coded Dead Drop: **$1,890**.
+    * **Skill 9** - Coded Dead Drop: **$2,310**.
+    * **Skill 10** - Selected Investigation: **$2,730**.
 * Atunci cand se lucreaza in co-op si partenerul a contribuit, salariul de baza este impartit 50/50 intre ambii jucatori.
 * Atunci cand partenerul nu contribuie, liderul primeste intregul salariu de baza.
 * Bonusurile existente de job continua sa fie calculate separat dupa stabilirea recompensei de baza.
