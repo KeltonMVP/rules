@@ -52,7 +52,7 @@ The Safebox system allows players to store weapons, materials and drugs anywhere
 * **Skill 4 Weapon Dealer** - 1 bullet ~ occupies 11 units.
 * **Skill 5 Weapon Dealer** - 1 bullet ~ occupies 8 units.
 
-<span style="color:rgb(170,17,17); font-weight: bold;">Shotgun / Combat:</span>
+<span style="color:rgb(170,17,17); font-weight: bold;">Shotgun / Sawn-off / Combat:</span>
 
 * **Skill 1 Weapon Dealer** - 1 bullet ~ occupies 40 units.
 * **Skill 2 Weapon Dealer** - 1 bullet ~ occupies 35 units.
@@ -68,7 +68,7 @@ The Safebox system allows players to store weapons, materials and drugs anywhere
 * **Skill 4 Weapon Dealer** - 1 bullet ~ occupies 21 units.
 * **Skill 5 Weapon Dealer** - 1 bullet ~ occupies 20 units.
 
-<span style="color:rgb(170,17,17); font-weight: bold;">MP5 / TEC-9:​​</span>
+<span style="color:rgb(170,17,17); font-weight: bold;">MP5 / Uzi / TEC-9:​​</span>
 
 * **Skill 1 Weapon Dealer** - 1 bullet ~ occupies 15 units.
 * **Skill 2 Weapon Dealer** - 1 bullet ~ occupies 14 units.

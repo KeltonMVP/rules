@@ -132,6 +132,7 @@ XP-ul acumulat de un jucator ramane chiar daca acesta paraseste clanul si revine
     * 90 XP maxim per membru, 1.4x XP per activitate.
     * 1 HQ Claim
         * Cu acesta ownerul clanului poate revendica un HQ de clan disponibil pe harta folosind comanda **/claimhq** la intrarea in HQ, *imaginea #4*.
+        * Clanul trebuie sa indeplineasca si conditiile din capitolul **Inactivitatea Clanului**.
         * Exista posibilitatea de a cumpara HQ Claim-uri suplimentare de pe /shop daca ownerul doreste sa-si schimbe HQ-ul.
         * Renuntarea la un HQ se face prin comanda **/leavehq**.
         * HQ-urile revendicate primesc in mod automat interiorul standard: **Off Track Betting**.
@@ -522,6 +523,8 @@ In timpul warului, la fiecare 5 minute se va spawna aleatoriu pe turf o cutie bo
 * Se poate folosi comanda /corder pentru a comanda pachetul de arme dorit.
 * Comanda poate fi folosita odata la **60 de secunde**.
 * Se poate comanda un pachet doar daca aveti licenta de arme valabila.
+* Implicit, pot comanda doar membrii cu **rank 5 sau mai mare**. Proprietarul clanului poate schimba rankul minim cu /cwithdrawpower corder < 1-6 >.
+* Materialele pentru comanda se iau din seiful clanului si intra in limita zilnica de materiale a membrului. Daca o comanda costa mai mult decat a ramas din limita, este refuzata. Proprietarul clanului nu are limita.
 
 
 ## Clan HQ
@@ -536,14 +539,15 @@ In timpul warului, la fiecare 5 minute se va spawna aleatoriu pe turf o cutie bo
 
 ### Inactivitatea Clanului
 Odata ce un clan este considerat inactiv, acestuia ii este luat HQ-ul pentru a putea fi luat de catre alt clan mai activ.
-Criteriile de eliberare a HQ-urilor sunt urmatoarele:
+Pentru a-si pastra HQ-ul, un clan are nevoie in fiecare luna de:
 
-* vechimea clanului minim 1 luna de zile.
-* sub 10 membri.
-* XP acumulat pe parcursul unei luni sub 11,000.
+* minim **3 jucatori activi** (**2** pentru clanurile mai vechi de 2 ani). Un jucator activ este un membru cu minim **5 ore reale** jucate in luna respectiva, intrat in clan cu cel putin **7 zile** inainte de finalul lunii.
+* minim **500 XP de clan** facut de membri in luna respectiva. XP-ul facut de un membru ramane clanului si dupa ce acesta pleaca.
 
-Doar clanurile care indeplinesc aceste conditii vor ramane fara HQ de clan iar XP-ul lunar se reseteaza la inceputul fiecarei luni.
-XP-ul lunar poate fi urmarit folosind comanda [/claninfo] in joc sau pe website pe pagina clanului. Rubrica de progress XP va fi vizibila pe website doar pentru clanurile sub 10 membri, cu vechime minim 1 luna de zile si care detin un HQ.
+Daca unui clan ii lipsesc jucatorii activi sau XP-ul necesar, acesta pierde HQ-ul pe 1 ale lunii urmatoare. Clanurile mai noi de 30 de zile isi pastreaza HQ-ul. Incepand cu data de 20, clanul primeste avertismente pe chat-ul clanului.
+Clanurile expirate pierd HQ-ul la 7 zile dupa expirare si nu pot folosi comanda **/claimhq**.
+Clanul care pierde HQ-ul primeste inapoi HQ Claim-ul. Comanda **/claimhq** cere aceleasi valori, calculate pe luna curenta sau pe cea trecuta, si se iau in calcul doar membrii aflati in clan de cel putin 7 zile in momentul folosirii comenzii.
+XP-ul lunar si jucatorii activi pot fi urmariti folosind comanda [/claninfo] in joc, iar pe website pe pagina clanului pentru clanurile care detin un HQ.
 
 ## Clan Vehicles
 * Clanurile pot detine vehicule **incepand cu nivelul 6**.
@@ -630,6 +634,7 @@ La selectarea unui membru de clan, ownerul clanului va avea o optiune referitoar
 
 ### /corder
 * Aceasta comanda va permiti sa va luati arme din HQ-ul clanului.
+* Rankul minim este stabilit de proprietarul clanului cu /cwithdrawpower corder < 1-6 > (implicit rank 5).
 * Exista in total 4 pachete de arme:
     * Order 1: Deagle - 75 gloante.
     * Order 2: Deagle - 75 gloante + AK-47 - 200 gloante.
@@ -690,7 +695,7 @@ To be continued..
 
 ### /clanwithdraw
 * Aceasta comanda va permite retragerea de bani, materiale sau droguri din seiful clanului: /clanwithdraw < money/materials/drugs > < cantitate >.
-* Proprietarul clanului nu are limita zilnica. Ceilalti membri pot retrage pe zi cel mult 250.000$, 200.000 materiale si 400 droguri, iar proprietarul poate schimba aceste limite pentru fiecare membru din /clanmembers, la Schimba accesele in clan. Materialele folosite cu /corder intra si ele in aceasta limita.
+* Proprietarul clanului nu are limita zilnica. Ceilalti membri pot retrage pe zi cel mult 250.000$, 200.000 materiale si 400 droguri, iar proprietarul poate schimba aceste limite pentru fiecare membru din /clanmembers, la Schimba accesele in clan. Materialele folosite cu /corder intra si ele in aceasta limita, iar /corder nu mai functioneaza dupa ce limita este atinsa.
 
 ### /clandeposit
 * Aceasta comanda va permite depozitarea de bani, materiale sau droguri in seiful clanului: /clandeposit < money/materials/drugs > < cantitate >.
@@ -700,6 +705,8 @@ To be continued..
 
 ### /cwithdrawpower
 * Aceasta comanda permite stabilirea unui rank minim pentru retragerea banilor, materialelor sau drogurilor cu /clanwithdraw.
+* Tot cu ea se stabileste si rankul minim pentru a comanda arme cu /corder.
+* Poate fi folosita doar de proprietarul clanului: /cwithdrawpower < money/drugs/materials/corder > < rank 1-6 >.
 
 ### /claimhq
 * Aceasta comanda permite dobandirea unui HQ de clan de la un anumit nivel.

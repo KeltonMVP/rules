@@ -221,7 +221,7 @@ Motivele pentru care se va acorda o amenda sunt urmatoarele:
 
 <span style="color:var(--pink);">9.1</span> Membrii cu rank 0 (Candidatii) nu au voie sa foloseasca comenzile si vehiculele factiunii in afara testului practic, care il sustin cu un tester langa ei (<span style="color:red;">sanctiune: Picarea Testelor</span>).
 
-<span style="color:var(--pink);">9.2</span> Membrii cu rank 0 au voie sa foloseasca comanda [<span style="color:var(--pink);">/r</span>] pe perioada testului practic doar in scopul testarii (nu aveti voie sa comunicati cu colegii) sau dupa sustinerea testului de intrare (<span style="color:red;">sanctiune: Picarea Testelor</span>).
+<span style="color:var(--pink);">9.2</span> Membrii cu rank 0 pot utiliza comanda [<span style="color:var(--pink);">/r</span>] pe perioada testului practic in scopul testarii, fiind permisa comunicarea cu colegii, atat timp cat aceasta nu deranjeaza desfasurarea testului sau nu ofera un avantaj candidatului. Comunicarea excesiva sau utilizarea comenzii in alte scopuri decat cele permise poate duce la sanctionare (<span style="color:red;">sanctiune: Picarea Testelor</span>).
 
 <span style="color:var(--pink);">9.3</span> Preluarea unui apel in timpul unui test practic este interzisa, exceptie atunci cand testerul anunta ca nu mai are nevoie de apeluri (<span style="color:orange;">sanctiune: amenda</span> la prima abatere, <span style="color:red;">Avertisment Verbal</span> la urmatoarea).
 

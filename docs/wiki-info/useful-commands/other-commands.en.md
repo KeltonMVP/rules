@@ -264,7 +264,7 @@ _Example: /clandeposit materials 1000000_
 
 ### /cwithdrawpower
 
-The command is only available to clan leaders, they can set the minimum rank that can use the /clanwithdraw command for money, materials or drugs.
+The command is only available to clan leaders, they can set the minimum rank that can use the /clanwithdraw command for money, materials or drugs, and the /corder command.
 
 ### /claimhq
 

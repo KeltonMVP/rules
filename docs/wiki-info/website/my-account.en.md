@@ -163,6 +163,12 @@ There are two types of achievements, for a total of **280** achievements:
 * Those that can be obtained only once and others that measure how many times a certain action has occurred.
 * For example, an achievement that is awarded once is to reach level 20, and an achievement that is counted is to organize an event.
 
+## Monthly Played
+
+The Monthly Played page shows, for each month, the hours played on the server (real + sleep) and the real hours played (without AFK or /sleep), together with a chart.
+
+Below it, the **Daily Real Hours** chart shows the real hours played in each of the last 60 days. A day runs from 00:00 to 23:59. The same page can also be found on every player's profile.
+
 ## Faction
 
 The factions page contains various information and logs regarding the factions in which the player is active or has been active in the past.

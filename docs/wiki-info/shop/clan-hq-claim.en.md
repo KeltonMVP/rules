@@ -49,6 +49,7 @@ Using the **/claninfo** command you will be able to see how many HQ Claims you h
 ## Usage
 
 - The clan owner can claim an available clan HQ on the map using the /claimhq command at the HQ entrance.
+- /claimhq only works if the clan meets the activity conditions: **3 active players** (**2** for clans older than 2 years) and **500 clan XP**, in the current or the previous month. Only members who have been in the clan for at least 7 days count. Details are in the **Clan Inactivity** chapter of the Clans page.
 - After using the above command, the HQ will come into the clan's possession.
 
 ## How to Buy?

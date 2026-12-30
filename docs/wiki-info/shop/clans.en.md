@@ -40,6 +40,7 @@ Upon purchasing such a package, you will be kicked by the server for synchroniza
 ## Characteristics
 
 - After the clan benefit period expires, the owner has 30 days to renew the clan.
+- The clan's HQ is lost 7 days after the clan expires. The clan gets the HQ Claim back and can use it with **/claimhq** after renewal.
 - If 30 days of inactivity are reached (without renewal), the clan is automatically disbanded in-game, and the clan's forum section is moved from official clans to unofficial clans.
 - The owner can disband the clan at any time or transfer it to another player.
 

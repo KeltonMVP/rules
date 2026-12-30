@@ -159,7 +159,7 @@ mari de 5 zile.
 
 <span style="color:var(--pink);">2.1.5</span> Nerespectarea regulilor de alegere a unui sublider se sanctioneaza cu <span style="color:red;">Leader Warn + rank down jucatorului promovat.</span>
 
-<span style="color:var(--pink);">2.1.6</span> Subliderul nu trebuie sa sustina test de intrare in factiune daca e adus din afara si nici sa fie trecut in topicul Evidenta Teste din moment ce nu sustine vreun test.
+<span style="color:var(--pink);">2.1.6</span> Subliderul nu trebuie sa sustina test de intrare in factiune daca e adus din afara si nici sa fie trecut in evidenta testelor din moment ce nu sustine vreun test.
 
 <span style="color:var(--pink);">2.1.7</span> Daca subliderul a primit rank down acesta va putea obtine din nou gradul de sublider dupa minim o luna de zile de la degradare (<span style="color:red;">sanctiune: Leader Warn + rank down jucatorului promovat</span>).
 
@@ -268,7 +268,11 @@ Incalcarea regulilor de mai sus va fi sanctionata cu <span style="color:red;">Av
 
 <span style="color:var(--pink);">4.4.1</span> Doar membrii de minim rank 4 si statut de Tester pot sustine teste cu candidatii.<br/>
 <span style="color:var(--pink);">4.4.2</span> Liderul are dreptul de a decide cui ofera statutul de Tester dintre membrii de minim rank 4.<br/>
-<span style="color:var(--pink);">4.4.3</span> Toti jucatorii care au sustinut test de intrare in factiune trebuie trecuti in mod obligatoriu in topicul specific logurilor testelor de pe forum de catre persoana care a sustinut testul (<span style="color:red;">sanctiune: Faction Warn</span> pentru tester sau <span style="color:red;">Leader Warn</span> daca liderul a sustinut testul).
+<span style="color:var(--pink);">4.4.3</span> Toti jucatorii care au sustinut test de intrare in factiune trebuie trecuti in mod obligatoriu in evidenta testelor de catre persoana care a sustinut testul (<span style="color:red;">sanctiune: Faction Warn</span> pentru tester sau <span style="color:red;">Leader Warn</span> daca liderul a sustinut testul).
+
+- testul se incepe cu comanda /ft, iar rezultatul (testul din regulament, testul practic daca exista si verdictul) se scrie pe server, din /members. Liderul il poate scrie si pe website.
+- rezultatul poate fi corectat pe website de catre tester timp de <span style="color:var(--pink);">24 de ore</span> si de catre Lider sau subliderii timp de <span style="color:var(--pink);">48 de ore</span>, iar dupa aceea poate fi corectat doar de catre managerii de factiuni (adminii 4+).
+- evidenta nu mai trebuie postata pe forum. Aceasta poate fi vazuta de catre toti jucatorii pe website, pe pagina factiunii (Complaints & Applications > Tests Evidence).
 
 #### <span style="color:#3baad5;">Reguli Testare Candidati</span>
 
@@ -1186,25 +1190,31 @@ Incalcarea tuturor regulilor de mai sus se sanctioneaza (<span style="color:red;
 
 ### Activitatea Membrilor
 
-<span style="color:var(--pink);">8.2.1</span> La inceputul fiecarei luni trebuie sa va ocupati voi de verificarea activitatii membrilor pe luna anterioara si sanctionarea lor. Acest lucru poate fi facut pe website in Leader Panel, tabul Member Activity.
+<span style="color:var(--pink);">8.2.1</span> La inceputul fiecarei luni trebuie sa verificati si sa confirmati pe website evidenta orelor jucate de membri in luna anterioara (Leader > Hours Evidence). Evidenta este facuta automat, iar dupa confirmare sanctiunile sunt acordate automat, inclusiv membrilor offline. Aceasta poate fi confirmata de catre Lider sau de catre un sublider.
 
 Membrii vor fi sanctionati in urmatorul fel:
 
 - sub 15 ore reale - prima abatere este <span style="color:red;">Faction Warn.</span>
-- sub 15 ore reale - a doua abatere este <span style="color:red;">Rank Down.</span>
+- sub 15 ore reale - a doua abatere este <span style="color:red;">Rank Down</span> (<span style="color:red;">Faction Warn</span> pentru membrii de rank 1).
 - sub 15 ore reale - a treia abatere este <span style="color:red;">Demitere.</span>
 - sub 8 ore reale - <span style="color:red;">demitere de la prima abatere.</span>
 
 !!! danger "Important"
-	Sanctiunile pentru activitate vor fi acordate doar membrilor care au cel putin 30 de zile in factiune.
+	Sanctiunile pentru activitate vor fi acordate doar membrilor care au cel putin 30 de zile in factiune la finalul lunii verificate.
 
-<span style="color:var(--pink);">8.2.2</span> Liderii care nu-si sanctioneaza membrii pana la finalul celei de-a doua zi din luna si incep sanctionarea lor din ziua urmatoare (de exemplu: 03.03.2021 sau mai tarziu) vor fi sanctionati cu <span style="color:red;">Avertisment Verbal</span> la functie fiind la prima abatere, urmand sa primeasca <span style="color:red;">Leader Warn</span> de la a doua abatere.
+!!! example "Nota informativa"
+	In luna decembrie minimul este de <span style="color:var(--pink);">10 ore reale</span> in loc de 15. Managerii de factiuni (adminii 4+) pot modifica minimul unei luni pentru toate factiunile.
 
-<span style="color:var(--pink);">8.2.3</span> Liderii vor fi nevoiti sa posteze evidenta lunara a orelor pe forum in topicul specific de ore lunare creat la fiecare factiune in parte. In acel topic se va posta un tabel cu orele reale ale membrilor vostri.
+<span style="color:var(--pink);">8.2.2</span> Evidenta trebuie confirmata pana la finalul celei de-a doua zi din luna. Liderii a caror evidenta nu este confirmata la timp (de exemplu: este confirmata in 03.02.2027 sau mai tarziu) vor fi sanctionati cu <span style="color:red;">Avertisment Verbal</span> la functie fiind la prima abatere, urmand sa primeasca <span style="color:red;">Leader Warn</span> de la a doua abatere.
 
-<span style="color:var(--pink);">8.2.4</span> Cel tarziu pana la finalul celei de-a doua zi a lunii va trebui postata evidenta (nu mai tarziu). Cine intarzie cu evidenta va fi sanctionat exact ca mai sus.
+<span style="color:var(--pink);">8.2.3</span> Evidenta orelor nu mai trebuie postata pe forum. Dupa confirmare, aceasta poate fi vazuta de catre toti jucatorii pe website, pe pagina factiunii (Activity & Reports > Hours Evidence).
 
-<span style="color:var(--pink);">8.2.5</span> Pentru a nu se ajunge la situatii in care un membru a avut prima abatere in 2020 si a doua abatere in 2022, rezultand in rank down, <span style="color:var(--pink);">abaterile se reseteaza mereu la 6 luni de la ultima sanctiune acordata</span> pentru lipsa orelor.
+<span style="color:var(--pink);">8.2.4</span> Liderul poate scuti de sanctiune, din pagina evidentei, un membru care are un motiv intemeiat (motivul trebuie precizat) sau care isi foloseste scutirea anuala. Subliderii pot confirma evidenta, dar nu pot acorda scutiri.
+
+- dupa confirmare, Liderul mai poate corecta evidenta timp de <span style="color:var(--pink);">48 de ore</span>, iar dupa aceea poate fi corectata doar de catre managerii de factiuni (adminii 4+).
+- demiterile nu pot fi anulate din pagina evidentei, asa ca verificati cu atentie lista inainte de confirmare.
+
+<span style="color:var(--pink);">8.2.5</span> Pentru a nu se ajunge la situatii in care un membru a avut prima abatere in 2020 si a doua abatere in 2022, rezultand in rank down, <span style="color:var(--pink);">abaterile se reseteaza mereu la 6 luni de la ultima sanctiune acordata</span> pentru lipsa orelor. Se iau in considerare doar abaterile din evidentele de pe website, incepand cu luna decembrie 2026.
 
 !!! example "Exemplu"
 	Daca un membru a primit prima sanctiune pentru ore jucate in 1 Ianuarie 2023, adica un FW fiind prima abatere, si pana in luna August nu mai are nicio abatere iar atunci va trebui sa primeasca inca o sanctiune ca nu are 15 ore reale, acesta va primi din nou un FW fiind prima abatere deoarece s-au resetat, 6 luni de la 1 ianuarie considerandu-se 1 iulie 2023.

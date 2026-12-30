@@ -132,6 +132,7 @@ The XP accumulated by a player remains even if they leave the clan and return la
     * 90 XP maximum per member, 1.4x XP per activity.
     * 1 HQ Claim
         * With this, the clan owner can claim an available clan HQ on the map using the **/claimhq** command at the HQ entrance, *image #4*.
+        * The clan must also meet the conditions from the **Clan Inactivity** chapter.
         * There is the possibility to buy additional HQ Claims from /shop if the owner wants to change their HQ.
         * Giving up an HQ is done through the **/leavehq** command.
         * Claimed HQs automatically receive the standard interior: **Off Track Betting**.
@@ -519,6 +520,8 @@ During the war, every 5 minutes a bonus box will spawn randomly on the turf (*im
 * You can use the /corder command to order the desired weapon pack.
 * The command can be used once every **60 seconds**.
 * You can only order a pack if you have a valid weapon license.
+* By default, only members with **rank 5 or higher** can order. The clan owner can change the minimum rank with /cwithdrawpower corder < 1-6 >.
+* The materials for an order are taken from the clan safe and count towards the daily materials limit of the member. If an order costs more than what is left of the limit, it is refused. The clan owner has no limit.
 
 
 ## Clan HQ
@@ -533,14 +536,15 @@ During the war, every 5 minutes a bonus box will spawn randomly on the turf (*im
 
 ### Clan Inactivity
 Once a clan is considered inactive, its HQ is taken away so it can be taken by another more active clan.
-The criteria for releasing HQs are as follows:
+To keep its HQ, a clan needs every month:
 
-* clan seniority minimum 1 month.
-* under 10 members.
-* XP accumulated over a month under 11,000.
+* at least **3 active players** (**2** for clans older than 2 years). An active player is a member with at least **5 real hours** played that month who joined the clan at least **7 days** before the end of the month.
+* at least **500 clan XP** earned by its members that month. The XP a member earned stays with the clan after they leave.
 
-Only clans that meet these conditions will be left without a clan HQ and monthly XP is reset at the beginning of each month.
-Monthly XP can be tracked using the [/claninfo] command in-game or on the website on the clan page. The XP progress section will be visible on the website only for clans under 10 members, with a minimum seniority of 1 month and that own an HQ.
+A clan that misses either condition loses its HQ on the 1st of the next month. Clans younger than 30 days keep their HQ. From the 20th, the clan gets warnings in the clan chat.
+Expired clans lose their HQ 7 days after they expire and cannot use **/claimhq**.
+A clan that loses its HQ gets the HQ Claim back. **/claimhq** requires the same numbers, counted on the current or the previous month, and only members who have been in the clan for at least 7 days when the command is used count.
+Monthly XP and active players can be tracked using the [/claninfo] command in-game, and on the website on the clan page for clans that own an HQ.
 
 ## Clan Vehicles
 * Clans can own vehicles **starting at level 6**.
@@ -627,6 +631,7 @@ When selecting a clan member, the clan owner will have an option regarding the m
 
 ### /corder
 * This command allows you to get weapons from the clan HQ.
+* The minimum rank is set by the clan owner with /cwithdrawpower corder < 1-6 > (rank 5 by default).
 * There are 4 weapon packs in total:
     * Order 1: Deagle - 75 bullets.
     * Order 2: Deagle - 75 bullets + AK-47 - 200 bullets.
@@ -687,7 +692,7 @@ To be continued..
 
 ### /clanwithdraw
 * This command will allow you to withdraw money, materials or drugs from the clan safe: /clanwithdraw < money/materials/drugs > < amount >.
-* The clan owner has no daily limit. Other members can withdraw at most $250,000, 200,000 materials and 400 drugs per day, and the owner can change these limits for each member from /clanmembers, under Change clan powers. Materials spent with /corder also count towards this limit.
+* The clan owner has no daily limit. Other members can withdraw at most $250,000, 200,000 materials and 400 drugs per day, and the owner can change these limits for each member from /clanmembers, under Change clan powers. Materials spent with /corder also count towards this limit, and /corder no longer works once the limit is reached.
 
 ### /clandeposit
 * This command will allow you to deposit money, materials or drugs in the clan safe: /clandeposit < money/materials/drugs > < amount >.
@@ -697,6 +702,8 @@ To be continued..
 
 ### /cwithdrawpower
 * This command allows setting a minimum rank for withdrawing money, materials or drugs with /clanwithdraw.
+* It also sets the minimum rank for ordering weapons with /corder.
+* Only the clan owner can use it: /cwithdrawpower < money/drugs/materials/corder > < rank 1-6 >.
 
 ### /claimhq
 * This command allows acquiring a clan HQ from a certain level.

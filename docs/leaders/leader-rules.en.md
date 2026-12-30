@@ -158,7 +158,7 @@
 
 <span style="color:var(--pink);">2.1.5</span> Failure to comply with the rules for selecting a subleader will be sanctioned with <span style="color:red;">Leader Warn + demotion of the promoted player's rank.</span>
 
-<span style="color:var(--pink);">2.1.6</span> The subleader does not need to undergo an entry test for the faction if they are brought in from outside, nor should they be listed in the Test Record topic since they are not undergoing any test.
+<span style="color:var(--pink);">2.1.6</span> The subleader does not need to undergo an entry test for the faction if they are brought in from outside, nor should they be listed in the tests evidence since they are not undergoing any test.
 
 <span style="color:var(--pink);">2.1.7</span> If the subleader has been demoted, they will be eligible to regain the subleader rank after a minimum of one month from the demotion (<span style="color:red;">sanction: Leader Warn + demotion of the promoted player's rank</span>).
 
@@ -267,7 +267,11 @@ Violation of the above rules will be sanctioned with <span style="color:red;">Ve
 
 <span style="color:var(--pink);">4.4.1</span> Only members with a minimum rank of 4 and Tester status can conduct tests with candidates.<br/>
 <span style="color:var(--pink);">4.4.2</span> The Leader has the right to decide who is granted Tester status among members with a minimum rank of 4.<br/>
-<span style="color:var(--pink);">4.4.3</span> All players who have taken the faction entry test must be obligatorily recorded in the specific test logs topic on the forum by the person who conducted the test (<span style="color:red;">sanction: Faction Warn</span> for the tester or <span style="color:red;">Leader Warn</span> if the leader conducted the test).
+<span style="color:var(--pink);">4.4.3</span> All players who have taken the faction entry test must be obligatorily recorded in the tests evidence by the person who conducted the test (<span style="color:red;">sanction: Faction Warn</span> for the tester or <span style="color:red;">Leader Warn</span> if the leader conducted the test).
+
+- the test is started with the /ft command, and the result (rules test, practical test if there is one, and the verdict) is written on the server, from /members. The Leader can also write it on the website.
+- the result can be corrected on the website by the tester for <span style="color:var(--pink);">24 hours</span> and by the Leader or Subleaders for <span style="color:var(--pink);">48 hours</span>, and after that it can only be corrected by faction managers (admins 4+).
+- the evidence no longer has to be posted on the forum. All players can see it on the website, on the faction page (Complaints & Applications > Tests Evidence).
 
 #### <span style="color:#3baad5;">Rules for Testing Candidates</span>
 
@@ -1186,25 +1190,31 @@ Violation of all the above rules will be penalized (<span style="color:red;">san
 
 ### Member Activity
 
-<span style="color:var(--pink);">8.2.1</span> At the beginning of each month, you must verify the activity of members for the previous month and sanction them. This can be done on the website in the Leader Panel, under the Member Activity tab.
+<span style="color:var(--pink);">8.2.1</span> At the beginning of each month, you must check and confirm on the website the evidence of the hours played by members in the previous month (Leader > Hours Evidence). The evidence is made automatically, and after it is confirmed the sanctions are given automatically, including to offline members. It can be confirmed by the Leader or by a Subleader.
 
 Members will be sanctioned as follows:
 
 - under 15 real hours - first offense is a <span style="color:red;">Faction Warn.</span>
-- under 15 real hours - second offense is a <span style="color:red;">Rank Down.</span>
+- under 15 real hours - second offense is a <span style="color:red;">Rank Down</span> (<span style="color:red;">Faction Warn</span> for rank 1 members).
 - under 15 real hours - third offense is a <span style="color:red;">Dismissal.</span>
 - under 8 real hours - <span style="color:red;">Dismissal from the first offense.</span>
 
 !!! danger "Important"
-	Sanctions for activity will only be given to members who have at least 30 days in the faction.
+	Sanctions for activity will only be given to members who have at least 30 days in the faction at the end of the month being checked.
 
-<span style="color:var(--pink);">8.2.2</span> Leaders who do not sanction their members by the end of the second day of the month and begin their sanctions from the following day (for example: 03.03.2021 or later) will be sanctioned with a <span style="color:red;">Verbal Warning</span> at the first offense, followed by a <span style="color:red;">Leader Warn</span> at the second offense.
+!!! example "Information Note"
+	In December the minimum is <span style="color:var(--pink);">10 real hours</span> instead of 15. Faction managers (admins 4+) can change the minimum of a month for all factions.
 
-<span style="color:var(--pink);">8.2.3</span> Leaders will be required to post monthly evidence of hours on the forum in the specific monthly hours topic created for each faction separately. In that topic, a table with the real hours of your members will be posted.
+<span style="color:var(--pink);">8.2.2</span> The evidence must be confirmed by the end of the second day of the month. Leaders whose evidence is not confirmed in time (for example: it is confirmed on 03.02.2027 or later) will be sanctioned with a <span style="color:red;">Verbal Warning</span> at the first offense, followed by a <span style="color:red;">Leader Warn</span> at the second offense.
 
-<span style="color:var(--pink);">8.2.4</span> No later than the end of the second day of the month, evidence must be posted (not later). Anyone who is late with the evidence will be sanctioned exactly as mentioned above.
+<span style="color:var(--pink);">8.2.3</span> The hours evidence no longer has to be posted on the forum. After it is confirmed, all players can see it on the website, on the faction page (Activity & Reports > Hours Evidence).
 
-<span style="color:var(--pink);">8.2.5</span> To avoid situations where a member had the first offense in 2020 and the second offense in 2022, resulting in a rank down, <span style="color:var(--pink);">offenses are always reset 6 months from the last sanction given</span> for lacking hours played.
+<span style="color:var(--pink);">8.2.4</span> On the evidence page, the Leader can exempt from the sanction a member who has a good reason (the reason must be specified) or who uses the yearly exemption. Subleaders can confirm the evidence, but they cannot give exemptions.
+
+- after it is confirmed, the Leader can still correct the evidence for <span style="color:var(--pink);">48 hours</span>, and after that it can only be corrected by faction managers (admins 4+).
+- dismissals cannot be undone from the evidence page, so check the list carefully before confirming.
+
+<span style="color:var(--pink);">8.2.5</span> To avoid situations where a member had the first offense in 2020 and the second offense in 2022, resulting in a rank down, <span style="color:var(--pink);">offenses are always reset 6 months from the last sanction given</span> for lacking hours played. Only offenses from the evidence on the website are counted, starting with December 2026.
 
 !!! example "Example"
 	If a member received their first sanction for played hours on January 1, 2023, which was an FW as the first offense, and until August they have no further offenses, but then they need to receive another sanction for not having 15 real hours, they will receive another FW as the first offense because the offenses reset. This reset occurs 6 months from January 1, considering July 1, 2023.

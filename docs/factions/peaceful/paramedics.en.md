@@ -220,7 +220,7 @@ The reasons for which a fine will be issued are as follows:
 
 <span style="color:var(--pink);">9.1</span> Members with rank 0 (Candidates) are not allowed to use faction commands and vehicles outside of the practical test, which they undertake with a tester alongside them (<span style="color:red;">sanction: Failing Tests</span>).
 
-<span style="color:var(--pink);">9.2</span> Members with rank 0 are allowed to use the [<span style="color:var(--pink);">/r</span>] command during the practical test only for testing purposes (you are not allowed to communicate with colleagues) or after passing the entrance test (<span style="color:red;">sanction: Failing Tests</span>).
+<span style="color:var(--pink);">9.2</span> Members with rank 0 may use the [<span style="color:var(--pink);">/r</span>] command during the practical test for testing purposes, and communicating with colleagues is allowed as long as it does not disrupt the test or give the candidate an advantage. Excessive communication or using the command for purposes other than those allowed may lead to a sanction (<span style="color:red;">sanction: Failing Tests</span>).
 
 <span style="color:var(--pink);">9.3</span> Taking a call during a practical test is prohibited, except when the tester announces that they no longer need calls (<span style="color:orange;">sanction: fine</span> for the first offense, <span style="color:red;">Verbal Warning</span> for subsequent offenses).
 
